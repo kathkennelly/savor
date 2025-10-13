@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Savor",
+  "version": "1.0.0",
+  "description": "Mindful tab management for ADHD/neurodiverse minds. Zero guilt, pure relief.",
+  "permissions": ["tabs", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Savor"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
